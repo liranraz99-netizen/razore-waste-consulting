@@ -334,3 +334,5 @@ img,video,iframe,canvas,embed,object{max-width:100%}video{height:auto}pre{max-wi
 .illu{margin:1.2rem 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem}.illu img{width:100%;height:auto;display:block}.illu figcaption{margin-top:.4rem}
 .sample-doc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem}
 @media (max-width:860px){.hero-art{order:2}}
+@media (min-width:900px){.sticky-cta{display:none}}
+@media (max-width:899px){body{padding-bottom:5rem}}
