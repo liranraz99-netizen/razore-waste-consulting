@@ -12,5 +12,5 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-waste-consulting/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-waste-consulting/image-sitemap.xml
+Sitemap: https://ashpa.construction-waste-israel.com/sitemap.xml
+Sitemap: https://ashpa.construction-waste-israel.com/image-sitemap.xml
